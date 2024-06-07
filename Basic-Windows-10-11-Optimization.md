@@ -27,7 +27,7 @@ Uninstalling drivers, the right way
 ## iwr -useb https://christitus.com/win | iex
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/4edd4eba-debb-49f5-ae28-3926ac03ad8f)
 
-_Power Plan: Go to your search bar again and type edit power plan If you are on a desktop PC, then click on high performance; if you are on a laptop, we recommend that you do this but keep it on balanced, as this can degrade your laptop battery life._
+Power Plan: Go to your search bar again and type edit power plan If you are on a desktop PC, then click on high performance; if you are on a laptop, we recommend that you do this but keep it on balanced, as this can degrade your laptop battery life.
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/8045bf39-777a-4c56-9797-8a3433a8e7c4)
 
 ## BCDEdit
