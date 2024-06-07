@@ -40,9 +40,9 @@ Open Device Manager (devmgmt.msc) and disable anything you’re not using. Be ca
 # Network adapters:
 * All WAN miniports
 * Microsoft ISATAP Adapter
-`**Storage controllers:**`
-* Microsoft iSCSI Initiator
-`**System devices:**`
+`Storage controllers:`
+*Microsoft iSCSI Initiator
+`System devices:`
 * Composite Bus Enumerator
 * Intel Management Engine / AMD PSP
 * Intel SPI (flash) Controller
