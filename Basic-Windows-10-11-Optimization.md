@@ -37,10 +37,10 @@ Open Device Manager (devmgmt.msc) and disable anything you’re not using. Be ca
 
 ## Display adapters:
 * Intel graphics (if you don’t use it, ideally should be disabled in the BIOS)
-Network adapters:
+## Network adapters:
 * All WAN miniports
 * Microsoft ISATAP Adapter
-Storage controllers:
+## Storage controllers:
 * Microsoft iSCSI Initiator
 * System devices:
 * Composite Bus Enumerator
