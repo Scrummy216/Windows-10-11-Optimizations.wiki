@@ -35,7 +35,7 @@ Disables the hypervisor which is unneeded on a gaming PC
 ## Device Manager
 Open Device Manager (devmgmt.msc) and disable anything you’re not using. Be careful not to disable something you use. Uninstalling a driver via Device Manager will most likely result in it reinstalling after reboot. In order to completely disable a driver, you must disable it instead of uninstalling. When you disable something in Device Manager, the driver is unloaded. Drivers interrupt the CPU, halting everything until the driver gets CPU time (some drivers are poorly programmed and can cause the system to halt for a very long time [stuttering]). What to disable:
 
-_Display adapters:_
+Display adapters:
 * Intel graphics (if you don’t use it, ideally should be disabled in the BIOS)
 # Network adapters:
 * All WAN miniports
