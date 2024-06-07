@@ -12,6 +12,12 @@ Uninstalling drivers, the right way
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/2b8c541f-3b08-411a-a102-2d05fa940e74)
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/c9addab1-596d-4228-a8a4-40edc604d7a2)
 
+**NVIDIA GPU SETTINGS**
+https://imgur.com/a/nvidia-settings-JJM4Ube
+
+**AMD GPU SETTINGS**
+https://imgur.com/a/amd-settings-TZhBwQ4
+
 Chris Titus debloat settings
 * Open powershell (Run as Admin)
 * Copy the command below to open the Chris Titus tool
