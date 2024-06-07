@@ -1,4 +1,4 @@
-**# Basic Windows 10/11 Optimization for Enhanced Performance and Reduced Input Lag**
+**Basic Windows 10/11 Optimization for Enhanced Performance and Reduced Input Lag**
 
 Uninstalling drivers, the right way
 * Before installing a new driver, uninstall it with Display Driver Uninstaller
