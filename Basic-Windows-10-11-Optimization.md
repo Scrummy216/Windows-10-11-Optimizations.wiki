@@ -15,7 +15,7 @@ Uninstalling drivers, the right way
 Chris Titus debloat settings
 * Open powershell (Run as Admin)
 * Copy the command below to open the Chris Titus tool
-## ### ### iwr -useb https://christitus.com/win | iex
+## iwr -useb https://christitus.com/win | iex
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/4edd4eba-debb-49f5-ae28-3926ac03ad8f)
 
 **BCDEdit**
