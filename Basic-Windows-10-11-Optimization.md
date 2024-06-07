@@ -24,7 +24,7 @@ https://imgur.com/a/amd-settings-TZhBwQ4
 ## iwr -useb https://christitus.com/win | iex
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/4edd4eba-debb-49f5-ae28-3926ac03ad8f)
 
-**## BCDEdit**
+## BCDEdit
 Run Command Prompt as admin and paste these italicized commands:
 To undo a command in BCDEdit, do bcdedit /deletevalue X (where X is tscsyncpolicy, useplatformtick, etc.)
 ****`bcdedit /set disabledynamictick yes`**** (Windows 8+)
@@ -32,7 +32,7 @@ This command forces the kernel timer to constantly poll for interrupts instead o
 ****bcdedit /set hypervisorlaunchtype off**`**
 Disables the hypervisor which is unneeded on a gaming PC
 
-**## Device Manager**
+## Device Manager
 Open Device Manager (devmgmt.msc) and disable anything you’re not using. Be careful not to disable something you use. Uninstalling a driver via Device Manager will most likely result in it reinstalling after reboot. In order to completely disable a driver, you must disable it instead of uninstalling. When you disable something in Device Manager, the driver is unloaded. Drivers interrupt the CPU, halting everything until the driver gets CPU time (some drivers are poorly programmed and can cause the system to halt for a very long time [stuttering]). What to disable:
 
 ## Display adapters:
