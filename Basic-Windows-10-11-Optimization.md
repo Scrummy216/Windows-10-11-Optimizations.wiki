@@ -18,7 +18,7 @@ https://imgur.com/a/nvidia-settings-JJM4Ube
 **AMD GPU SETTINGS**
 https://imgur.com/a/amd-settings-TZhBwQ4
 
-Chris Titus debloat settings
+### Chris Titus debloat settings
 * Open powershell (Run as Admin)
 * Copy the command below to open the Chris Titus tool
 ## iwr -useb https://christitus.com/win | iex
