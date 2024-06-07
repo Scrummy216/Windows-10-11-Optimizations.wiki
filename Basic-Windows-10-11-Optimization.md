@@ -23,7 +23,7 @@ Run Command Prompt as admin and paste these italicized commands:
 To undo a command in BCDEdit, do bcdedit /deletevalue X (where X is tscsyncpolicy, useplatformtick, etc.)
 ****`bcdedit /set disabledynamictick yes`**** (Windows 8+)
 This command forces the kernel timer to constantly poll for interrupts instead of wait for them; dynamic tick was implemented as a power saving feature for laptops but hurts desktop performance
-**`**bcdedit /set hypervisorlaunchtype off**`**
+****bcdedit /set hypervisorlaunchtype off**`**
 Disables the hypervisor which is unneeded on a gaming PC
 
 **Device Manager**
