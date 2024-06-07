@@ -12,12 +12,12 @@ Uninstalling drivers, the right way
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/2b8c541f-3b08-411a-a102-2d05fa940e74)
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/c9addab1-596d-4228-a8a4-40edc604d7a2)
 
-**NVIDIA GPU SETTINGS;**
+# NVIDIA GPU SETTINGS
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/a236e94e-4679-443a-96df-1c330fbb30be)
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/a53f64f5-3583-4b03-8288-81585878cf76)
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/f8d09389-f747-43a4-949c-942c6c668b45)
 
-**AMD GPU SETTINGS**
+# AMD GPU SETTINGS
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/23cc1dcf-d34c-4e17-90ee-a28befcb6400)
 ![image](https://github.com/Scrummy216/Windows-10-11-Optimizations/assets/155396123/0f92bdfe-4ff4-49f3-80cb-e1340f5a0619)
 
